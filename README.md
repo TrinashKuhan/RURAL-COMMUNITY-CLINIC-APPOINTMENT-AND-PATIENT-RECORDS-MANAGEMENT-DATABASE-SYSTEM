@@ -1,0 +1,2 @@
+# RURAL-COMMUNITY-CLINIC-APPOINTMENT-AND-PATIENT-RECORDS-MANAGEMENT-DATABASE-SYSTEM
+This repository contains our coursework for SECD2523 Database. Our project addresses a challenge faced by many rural community clinics, which still rely on traditional file-based systems to store their information which makes it harder to retrieve records. To address these issues, we designed a centralized database system.
